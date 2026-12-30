@@ -52,7 +52,7 @@ fun Project.setupCommon() {
         ndkVersion = "30.0.15729638"
 
         defaultConfig.apply {
-            minSdk = 24
+            minSdk = 23
         }
 
         compileOptions.apply {
